@@ -16,13 +16,13 @@
     - title: Ph.D. in Industrial Engineering 
       institution: Purdue University
       year: 2024 - present
-    - title: Masters of Science in Electrical Engineering and Electronics Engineering
+    - title: Master of Science in Electrical Engineering and Electronics Engineering
       institution: Universiti Teknologi Petronas, Malaysia
       year: 2022 - 2024
       #description:
       #  - Description 1.
       #  - Description 2.
-    - title: B.Eng in Computer Engineering
+    - title: Bachelor of Engineering in Computer Engineering
       institution: University of Ilorin
       year: 2014 - 2019
       #description:
@@ -52,7 +52,7 @@
       description:
         - Developed a simulation pipeline for robotic arm manipulation with tactile sensing.
         - Designed and implemented a reinforcement learning pipeline for task learning.
-        
+
     # - title: Software Engineer Intern
     #   institution: Adwords Insights Team @ Google
     #   year: Jun - Aug 2021
