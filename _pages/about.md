@@ -26,7 +26,7 @@ Hi! I am currently a second-year Ph.D. student at Edwardson School of Industrial
 
 Prior to Purdue, I received my Master's degree in Electrical and Electronics Engineering from Universiti Teknologi Petronas, Malaysia in 2024 and Bachelor's degree in Computer Engineering from University of Ilorin, Nigeria in 2019.
 
-My research focuses on equipping robots with human-like advanced manipulation intelligence that enable them to better perceive and interact with their environments in a manner that encourage safety and data-efficiency. This includes exploring a range of emerging topics:
+My research focuses on enabling robots with human-like manipulation intelligence that empowers them to better perceive and interact with their environments in a manner that encourage safety and data-efficiency. This includes exploring a range of emerging topics:
 
 - **Embodied AI**: Robotic Manipulation, Robot learning, Affordance Learning,
 -	**Computer Vision**: Scene Understanding
