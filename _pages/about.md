@@ -31,14 +31,13 @@ My research centers on enabling robots to perceive and interact with their envir
 -	**Human-Object Interaction**: Egocentric Vision, Interaction Understanding / Generation
 -	**Efficient Learning**: Learning under Weak Supervision & Limited Data
 
-
-I also did summer internships at Google and Meta, working on automated Ads bidding and large-scale video recommendation systems respectively.
-
 Prior to Purdue, I received my Master's degree in Electrical and Electronics Engineering from Universiti Teknologi Petronas, Malaysia in 2024 and Bachelor's degree in Computer Engineering from University of Ilorin, Nigeria in 2019. 
 
 :loudspeaker: I am actively seeking **Internship** positions in **Summer 2026**. Feel free to reach out for potential positions or collaborations!
 
-<!-- I also spent a summer as a research assistant at Stanford, where I was advised by Prof. [John Pauly](https://web.stanford.edu/~pauly/) and Prof. [Greg Zaharchuk](https://profiles.stanford.edu/greg-zaharchuk). -->
+<!-- I also did summer internships at Google and Meta, working on automated Ads bidding and large-scale video recommendation systems respectively.
+
+I also spent a summer as a research assistant at Stanford, where I was advised by Prof. [John Pauly](https://web.stanford.edu/~pauly/) and Prof. [Greg Zaharchuk](https://profiles.stanford.edu/greg-zaharchuk). -->
 
 
 <!--
