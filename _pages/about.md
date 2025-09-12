@@ -35,9 +35,12 @@ My research centers on enabling robots to perceive and interact with their envir
 I also did summer internships at Google and Meta, working on automated Ads bidding and large-scale video recommendation systems respectively.
 
 Prior to Purdue, I received my Master's degree in Electrical and Electronics Engineering from Universiti Teknologi Petronas, Malaysia in 2024 and Bachelor's degree in Computer Engineering from University of Ilorin, Nigeria in 2019. 
-<!-- I also spent a summer as a research assistant at Stanford, where I was advised by Prof. [John Pauly](https://web.stanford.edu/~pauly/) and Prof. [Greg Zaharchuk](https://profiles.stanford.edu/greg-zaharchuk). -->
 
 :loudspeaker: I am actively seeking **Internship** positions in **Summer 2026**. Feel free to reach out for potential positions or collaborations!
+
+<!-- I also spent a summer as a research assistant at Stanford, where I was advised by Prof. [John Pauly](https://web.stanford.edu/~pauly/) and Prof. [Greg Zaharchuk](https://profiles.stanford.edu/greg-zaharchuk). -->
+
+
 <!--
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.test
 
