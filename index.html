@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">    <!-- Metadata, OpenGraph and Schema.org -->
     
     <!-- Website verification -->
-    <meta name="google-site-verification" content="MARJu3erA7Z6jybcmR5fgSNRNtCNYMAYkk0jidGGr8A">
+    <meta name="google-site-verification" content="auxQx4aziD-rLcR-EriPgC-zaoXGHy7eVxl0X_CjaoMA">
 <!-- Avoid warning on Google Chrome
         Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.
         see https://stackoverflow.com/a/75119417
@@ -59,7 +59,7 @@
   </head>
 
   <!-- Body -->
-  <body class="fixed-top-nav ">
+  <body class="fixed-top-nav sticky-bottom-footer">
 
     <!-- Header -->
     <header>
@@ -93,10 +93,6 @@
                 <a class="nav-link" href="/">about<span class="sr-only">(current)</span></a>
               </li>
               
-              <!-- Blog -->
-              <li class="nav-item ">
-                <a class="nav-link" href="/blog/">blog</a>
-              </li>
 
               <!-- Other pages -->
               <li class="nav-item ">
@@ -121,12 +117,6 @@
         </div>
       </nav>
 
-      <!-- Scrolling Progress Bar -->
-      <progress id="progress" value="0">
-        <div class="progress-container">
-          <span class="progress-bar"></span>
-        </div>
-      </progress>
     </header>
 
 
@@ -283,11 +273,11 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     <div class="author">
       
 
-      <em>Junshen Xu</em>, <a href="https://dcmoyer.github.io/" rel="external nofollow noopener" target="_blank">Daniel Moyer</a>, <a href="https://scholar.google.com/citations?user=mXUhe04AAAAJ" rel="external nofollow noopener" target="_blank">Borjan Gagoski</a>, <a href="https://scholar.harvard.edu/iglesias" rel="external nofollow noopener" target="_blank">Juan Eugenio Iglesias</a>, and
-      <span class="more-authors" title="click to view 3 more authors" onclick="
+      Junshen Xu, <a href="https://dcmoyer.github.io/" rel="external nofollow noopener" target="_blank">Daniel Moyer</a>, <a href="https://scholar.google.com/citations?user=mXUhe04AAAAJ" rel="external nofollow noopener" target="_blank">Borjan Gagoski</a>, <a href="https://scholar.harvard.edu/iglesias" rel="external nofollow noopener" target="_blank">Juan Eugenio Iglesias</a>, P. Ellen Grant, and
+      <span class="more-authors" title="click to view 2 more authors" onclick="
                 var element = $(this);
                 element.attr('title', '');
-                var more_authors_text = element.text() == '3 more authors' ? 'P. Ellen Grant, Polina Golland, Elfar Adalsteinsson' : '3 more authors';
+                var more_authors_text = element.text() == '2 more authors' ? 'Polina Golland, Elfar Adalsteinsson' : '2 more authors';
                 var cursorPosition = 0;
                 var textAdder = setInterval(function(){
                   element.text(more_authors_text.substring(0, cursorPosition + 1));
@@ -295,7 +285,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
                     clearInterval(textAdder);
                   }
               }, '10');
-              ">3 more authors</span>
+              ">2 more authors</span>
 </div>
 
     <!-- Journal/Book title and date -->
@@ -317,6 +307,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     </div>
     
     <div class="badges">
+      <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-doi="10.1109/TMI.2023.3236216"></span>
+      <span class="__dimensions_badge_embed__" data-doi="10.1109/TMI.2023.3236216" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
     </div>
 
     <!-- Hidden abstract block -->
@@ -367,11 +359,11 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     <div class="author">
       
 
-      <em>Junshen Xu</em>, <a href="https://dcmoyer.github.io/" rel="external nofollow noopener" target="_blank">Daniel Moyer</a>, <a href="https://scholar.google.com/citations?user=W4dqZ7EAAAAJ" rel="external nofollow noopener" target="_blank">P. Ellen Grant</a>, <a href="https://people.csail.mit.edu/polina/" rel="external nofollow noopener" target="_blank">Polina Golland</a>, and
-      <span class="more-authors" title="click to view 2 more authors" onclick="
+      Junshen Xu, <a href="https://dcmoyer.github.io/" rel="external nofollow noopener" target="_blank">Daniel Moyer</a>, <a href="https://scholar.google.com/citations?user=W4dqZ7EAAAAJ" rel="external nofollow noopener" target="_blank">P. Ellen Grant</a>, <a href="https://people.csail.mit.edu/polina/" rel="external nofollow noopener" target="_blank">Polina Golland</a>, <a href="https://scholar.harvard.edu/iglesias" rel="external nofollow noopener" target="_blank">Juan Eugenio Iglesias</a>, and
+      <span class="more-authors" title="click to view 1 more author" onclick="
                 var element = $(this);
                 element.attr('title', '');
-                var more_authors_text = element.text() == '2 more authors' ? 'Juan Eugenio Iglesias, Elfar Adalsteinsson' : '2 more authors';
+                var more_authors_text = element.text() == '1 more author' ? 'Elfar Adalsteinsson' : '1 more author';
                 var cursorPosition = 0;
                 var textAdder = setInterval(function(){
                   element.text(more_authors_text.substring(0, cursorPosition + 1));
@@ -379,7 +371,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
                     clearInterval(textAdder);
                   }
               }, '10');
-              ">2 more authors</span>
+              ">1 more author</span>
 </div>
 
     <!-- Journal/Book title and date -->
@@ -402,6 +394,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     </div>
     
     <div class="badges">
+      <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-isbn="978-3-031-16446-0"></span>
+      <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
     </div>
 
     <!-- Hidden abstract block -->
@@ -452,11 +446,11 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     <div class="author">
       
 
-      <a href="https://scholar.google.com/citations?user=mXUhe04AAAAJ" rel="external nofollow noopener" target="_blank">Borjan Gagoski*</a>, <em>Junshen Xu*</em>, Paul Wighton, M. Dylan Tisdall, and
-      <span class="more-authors" title="click to view 6 more authors" onclick="
+      <a href="https://scholar.google.com/citations?user=mXUhe04AAAAJ" rel="external nofollow noopener" target="_blank">Borjan Gagoski*</a>, Junshen Xu*, Paul Wighton, M. Dylan Tisdall, Robert Frost, and
+      <span class="more-authors" title="click to view 5 more authors" onclick="
                 var element = $(this);
                 element.attr('title', '');
-                var more_authors_text = element.text() == '6 more authors' ? 'Robert Frost, Wei-Ching Lo, Polina Golland, Andre Kouwe, Elfar Adalsteinsson, P. Ellen Grant' : '6 more authors';
+                var more_authors_text = element.text() == '5 more authors' ? 'Wei-Ching Lo, Polina Golland, Andre Kouwe, Elfar Adalsteinsson, P. Ellen Grant' : '5 more authors';
                 var cursorPosition = 0;
                 var textAdder = setInterval(function(){
                   element.text(more_authors_text.substring(0, cursorPosition + 1));
@@ -464,7 +458,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
                     clearInterval(textAdder);
                   }
               }, '10');
-              ">6 more authors</span>
+              ">5 more authors</span>
 </div>
 
     <!-- Journal/Book title and date -->
@@ -484,6 +478,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     </div>
     
     <div class="badges">
+      <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-arxiv-id="https://onlinelibrary.wiley.com/doi/pdf/10.1002/mrm.29106"></span>
+      <span class="__dimensions_badge_embed__" data-doi="https://doi.org/10.1002/mrm.29106" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
     </div>
 
     <!-- Hidden abstract block -->
@@ -534,11 +530,11 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     <div class="author">
       
 
-      <em>Junshen Xu*</em>, <a href="https://scholar.google.com/citations?user=M6LlDA4AAAAJ" rel="external nofollow noopener" target="_blank">Molin Zhang*</a>, <a href="https://scholar.google.com/citations?user=HYUyyTsAAAAJ" rel="external nofollow noopener" target="_blank">Esra Abaci Turk</a>, Larry Zhang, and
-      <span class="more-authors" title="click to view 4 more authors" onclick="
+      Junshen Xu*, <a href="https://scholar.google.com/citations?user=M6LlDA4AAAAJ" rel="external nofollow noopener" target="_blank">Molin Zhang*</a>, <a href="https://scholar.google.com/citations?user=HYUyyTsAAAAJ" rel="external nofollow noopener" target="_blank">Esra Abaci Turk</a>, Larry Zhang, <a href="https://scholar.google.com/citations?user=W4dqZ7EAAAAJ" rel="external nofollow noopener" target="_blank">P. Ellen Grant</a>, and
+      <span class="more-authors" title="click to view 3 more authors" onclick="
                 var element = $(this);
                 element.attr('title', '');
-                var more_authors_text = element.text() == '4 more authors' ? 'P. Ellen Grant, Kui Ying, Polina Golland, Elfar Adalsteinsson' : '4 more authors';
+                var more_authors_text = element.text() == '3 more authors' ? 'Kui Ying, Polina Golland, Elfar Adalsteinsson' : '3 more authors';
                 var cursorPosition = 0;
                 var textAdder = setInterval(function(){
                   element.text(more_authors_text.substring(0, cursorPosition + 1));
@@ -546,7 +542,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
                     clearInterval(textAdder);
                   }
               }, '10');
-              ">4 more authors</span>
+              ">3 more authors</span>
 </div>
 
     <!-- Journal/Book title and date -->
@@ -569,6 +565,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     </div>
     
     <div class="badges">
+      <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-isbn="978-3-030-32251-9"></span>
+      <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
     </div>
 
     <!-- Hidden abstract block -->
@@ -619,20 +617,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     <div class="author">
       
 
-      <em>Junshen Xu</em>, Eric Z. Chen, Xiao Chen, Terrence Chen, and
-      <span class="more-authors" title="click to view 1 more author" onclick="
-                var element = $(this);
-                element.attr('title', '');
-                var more_authors_text = element.text() == '1 more author' ? 'Shanhui Sun' : '1 more author';
-                var cursorPosition = 0;
-                var textAdder = setInterval(function(){
-                  element.text(more_authors_text.substring(0, cursorPosition + 1));
-                  if (++cursorPosition == more_authors_text.length){
-                    clearInterval(textAdder);
-                  }
-              }, '10');
-              ">1 more author</span>
-</div>
+      Junshen Xu, Eric Z. Chen, Xiao Chen, Terrence Chen, and Shanhui Sun</div>
 
     <!-- Journal/Book title and date -->
     
@@ -653,6 +638,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     </div>
     
     <div class="badges">
+      <span class="altmetric-embed" data-hide-no-mentions="true" data-hide-less-than="15" data-badge-type="2" data-badge-popover="right" data-isbn="978-3-030-87202-1"></span>
+      <span class="__dimensions_badge_embed__" data-pmid="" data-hide-zero-citations="true" data-style="small_rectangle" data-legend="hover-right" style="margin-bottom: 3px;"></span>
     </div>
 
     <!-- Hidden abstract block -->
@@ -689,9 +676,8 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
       
     </div>
 
-    <!-- Footer -->    
-    <footer class="fixed-bottom">
-      <div class="container mt-0">
+    <!-- Footer -->    <footer class="sticky-bottom mt-5">
+      <div class="container">
         © Copyright 2025 Temitope Ibrahim Amosa. # Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. # Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
 Last updated: September 12, 2025.
       </div>
@@ -723,6 +709,8 @@ Last updated: September 12, 2025.
   <script defer src="/assets/js/copy_code.js" type="text/javascript"></script>
 
     
+  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+  <script async src="https://badge.dimensions.ai/badge.js"></script>
 
     <!-- MathJax -->
   <script type="text/javascript">
@@ -744,83 +732,6 @@ Last updated: September 12, 2025.
     gtag('config', 'G-NYJ88YK0VS');
   </script>
     
-
-<!-- Scrolling Progress Bar -->
-<script type="text/javascript">
-  /*
-   * This JavaScript code has been adapted from the article 
-   * https://css-tricks.com/reading-position-indicator/ authored by Pankaj Parashar, 
-   * published on the website https://css-tricks.com on the 7th of May, 2014.
-   * Couple of changes were made to the original code to make it compatible 
-   * with the `al-foio` theme.
-   */
-  const progressBar = $("#progress");
-  /*
-   * We set up the bar after all elements are done loading.
-   * In some cases, if the images in the page are larger than the intended
-   * size they'll have on the page, they'll be resized via CSS to accomodate
-   * the desired size. This mistake, however, breaks the computations as the
-   * scroll size is computed as soon as the elements finish loading.
-   * To account for this, a minimal delay was introduced before computing the
-   * values.
-   */
-  window.onload = function () {
-    setTimeout(progressBarSetup, 50);
-  };
-  /*
-   * We set up the bar according to the browser.
-   * If the browser supports the progress element we use that.
-   * Otherwise, we resize the bar thru CSS styling
-   */
-  function progressBarSetup() {
-    if ("max" in document.createElement("progress")) {
-      initializeProgressElement();
-      $(document).on("scroll", function() {
-        progressBar.attr({ value: getCurrentScrollPosition() });
-      });
-      $(window).on("resize", initializeProgressElement);
-    } else {
-      resizeProgressBar();
-      $(document).on("scroll", resizeProgressBar);
-      $(window).on("resize", resizeProgressBar);
-    }
-  }
-  /*
-   * The vertical scroll position is the same as the number of pixels that
-   * are hidden from view above the scrollable area. Thus, a value > 0 is
-   * how much the user has scrolled from the top
-   */
-  function getCurrentScrollPosition() {
-    return $(window).scrollTop();
-  }
-
-  function initializeProgressElement() {
-    let navbarHeight = $("#navbar").outerHeight(true);
-    $("body").css({ "padding-top": navbarHeight });
-    $("progress-container").css({ "padding-top": navbarHeight });
-    progressBar.css({ top: navbarHeight });
-    progressBar.attr({
-      max: getDistanceToScroll(),
-      value: getCurrentScrollPosition(),
-    });
-  }
-  /*
-   * The offset between the html document height and the browser viewport
-   * height will be greater than zero if vertical scroll is possible.
-   * This is the distance the user can scroll
-   */
-  function getDistanceToScroll() {
-    return $(document).height() - $(window).height();
-  }
-
-  function resizeProgressBar() {
-    progressBar.css({ width: getWidthPercentage() + "%" });
-  }
-  // The scroll ratio equals the percentage to resize the bar
-  function getWidthPercentage() {
-    return (getCurrentScrollPosition() / getDistanceToScroll()) * 100;
-  }
-</script>
 
   </body>
 </html>
