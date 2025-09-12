@@ -24,14 +24,14 @@ social: true  # includes social icons at the bottom of the page
 
 Hi! I am currently a second-year Ph.D. student at Edwardson School of Industrial Engineering in Purdue University. I am advised by Prof. [Yu She](https://engineering.purdue.edu/IE/people/ptProfile?resource_id=256650&group_id=5708) and collaborate closely with Prof. [Joseph Campbell](https://www.cs.purdue.edu/people/faculty/joecamp.html) and Prof. [Aniket Bera](https://www.cs.purdue.edu/people/faculty/bera89.html).
 
+Prior to Purdue, I received my Master's degree in Electrical and Electronics Engineering from Universiti Teknologi Petronas, Malaysia in 2024 and Bachelor's degree in Computer Engineering from University of Ilorin, Nigeria in 2019.
+
 My research centers on enabling robots to perceive and interact with their environments in a human-like yet data-efficient manner. This includes exploring a range of emerging topics:
 
 - **Embodied AI**: Robotic Manipulation, Robot learning, Affordance Learning,
 -	**Computer Vision**: Scene Understanding
 -	**Human-Object Interaction**: Egocentric Vision, Interaction Understanding / Generation
--	**Efficient Learning**: Learning under Weak Supervision & Limited Data
-
-Prior to Purdue, I received my Master's degree in Electrical and Electronics Engineering from Universiti Teknologi Petronas, Malaysia in 2024 and Bachelor's degree in Computer Engineering from University of Ilorin, Nigeria in 2019. 
+-	**Efficient Learning**: Learning under Weak Supervision & Limited Data 
 
 :loudspeaker: I am actively seeking **Internship** positions in **Summer 2026**. Feel free to reach out for potential positions or collaborations!
 
