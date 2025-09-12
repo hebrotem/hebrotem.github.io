@@ -10,8 +10,8 @@ profile:
   image_circular: true # crops the image to make it circular
   address: >
     <p>Room 252</p>
-    <p>Potter (A. A.) Engineering Center </p>
-    <p>500 Central Dr. </p>
+    <p>A.A Potter Engineering Center (POTR)</p>
+    <p>500 Central Dr, </p>
     <p>West Lafayette, IN 47907</p>
 
 news: true  # includes a list of news items
