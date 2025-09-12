@@ -6,19 +6,21 @@ subtitle: # <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: temitope_headshot.jpg
   image_circular: true # crops the image to make it circular
   address: >
-    <p>Room 36-776A</p>
-    <p>50 Vassar St. </p>
-    <p>(MIT building 36) </p>
-    <p>Cambridge, MA 02139</p>
+    <p>Room 252</p>
+    <p>Potter (A. A.) Engineering Center </p>
+    <p>500 Central Dr. </p>
+    <p>West Lafayette, IN 47907</p>
 
 news: true  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
+
+
 
 Hi! I am currently a second-year Ph.D. student at Edwardson School of Industrial Engineering in Purdue University. I am advised by Prof. [Yu She](https://engineering.purdue.edu/IE/people/ptProfile?resource_id=256650&group_id=5708) and collaborate closely with Prof. [Joseph Campbell](https://www.cs.purdue.edu/people/faculty/joecamp.html) and Prof. [Aniket Bera](https://www.cs.purdue.edu/people/faculty/bera89.html).
 
