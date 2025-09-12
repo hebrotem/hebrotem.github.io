@@ -15,7 +15,7 @@
   contents:
     - title: Ph.D. in Industrial Engineering 
       institution: Purdue University
-      year: 2024 - now
+      year: 2024 - present
     - title: Masters of Science in Electrical Engineering and Electronics Engineering
       institution: Universiti Teknologi Petronas, Malaysia
       year: 2022 - 2024
@@ -29,38 +29,47 @@
       #  - Description 1.
       #  - Description 2.
 
-- title: Experience
+- title: Relevant Experience
   type: time_table
   contents:
-    - title: Research Assistant
-      institution: Massachusetts Institute of Technology
-      year: 2018 - present
+    - title: Data Science Fellow - Climate Change Impact on Crop Yield
+      institution: Purdue Data Mine (Collaboration with Corteva Agriscience)
+      year: Jan. 2024 - May 2024
       description:
-        - 2D-to-3D reconstruction
-        - Image quality assessment
-        - 3D pose estimation pipeline for fetal MRI
-    - title: Machine Learning Engineer Intern
-      institution: Instagram Reels Core Ranking @ Meta
-      year: May - Aug 2022
+        - Analyzed historical climate and agricultural yield data
+        - Developed predictive model to forecast yield trends
+        - Designed an interactive dashboard
+    - title: Research Assistant - Robot Learning in Unstructured Environment
+      institution: Digital Agricultural Discovery Lab, Purdue University
+      year: Jan 2024 - May 2025
       description:
-        - Mitigated short video bias in Reels
-    - title: Software Engineer Intern
-      institution: Adwords Insights Team @ Google
-      year: Jun - Aug 2021
+        - Developed a simulation pipeline for team of UAV and UGV in virtual agricultural environment
+        - Designed a sensor fusion pipeline in ROS2 for the team of robots
+        - Designed and implemented a Sim2Real pipeline to transfer learning-based navigation models
+    - title: Research Assistant - Robot Learning in Unstructured Environment
+      institution: Mechanisms And Robotic Systems Lab, Purdue University
+      year: May 2025 - present
       description:
-        - Improved keyword classification in search ads
-        - Developed algorithms to detect the cold start of bidding strategies
-    - title: Research Scientist Intern
-      institution: United Imaging Intellignece America
-      year: Jun - Aug 2020
-      description:
-        - Multi-modal image registration with neural ODE
-        - Differentiable Digitally Reconstructed Radiograph (DRR)
-    - title: Research Assistant
-      institution: Stanford University
-      year: Jun - Aug 2017
-      description:
-        - Low dose PET reconstruction with deep learning
+        - Developed a simulation pipeline for robotic arm manipulation with tactile sensing.
+        - Designed and implemented a reinforcement learning pipeline for task learning.
+        
+    # - title: Software Engineer Intern
+    #   institution: Adwords Insights Team @ Google
+    #   year: Jun - Aug 2021
+    #   description:
+    #     - Improved keyword classification in search ads
+    #     - Developed algorithms to detect the cold start of bidding strategies
+    # - title: Research Scientist Intern
+    #   institution: United Imaging Intellignece America
+    #   year: Jun - Aug 2020
+    #   description:
+    #     - Multi-modal image registration with neural ODE
+    #     - Differentiable Digitally Reconstructed Radiograph (DRR)
+    # - title: Research Assistant
+    #   institution: Stanford University
+    #   year: Jun - Aug 2017
+    #   description:
+    #     - Low dose PET reconstruction with deep learning
 
 # - title: Open Source Projects
 #   type: time_table
