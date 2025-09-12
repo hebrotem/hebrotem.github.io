@@ -8,11 +8,11 @@ profile:
   align: right
   image: temitope_headshot.jpg
   image_circular: true # crops the image to make it circular
-  # address: >
-  #   <p>Room 252</p>
-  #   <p>A.A Potter Engineering Center (POTR)</p>
-  #   <p>500 Central Dr, </p>
-  #   <p>West Lafayette, IN 47907</p>
+  address: 
+    <p>Room 252</p>
+    <p>A.A Potter Engineering Center (POTR)</p>
+    <p>500 Central Dr, </p>
+    <p>West Lafayette, IN 47907</p>
 
 news: true  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
