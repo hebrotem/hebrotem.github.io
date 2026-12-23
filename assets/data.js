@@ -7,23 +7,23 @@
 window.SITE = {
   name: "Temitope Amosa",            // TODO: confirm how you want your name shown
   shortName: "Temi",
-  role: "PhD Candidate, Industrial Engineering",
+  role: "Ph.D. Student, Industrial Engineering",
   affiliation: "MARS Lab, Edwardson School of Industrial Engineering, Purdue University",
   email: "tamosa@purdue.edu",
   photo: "assets/img/temi.jpg",       // square image works best
   cv: "",                             // e.g. "assets/cv.pdf"
   links: [   // paste YOUR profile URLs; empty ones show as grey placeholders
     { label: "Google Scholar", url: "https://scholar.google.com/citations?hl=en&user=Lloa6s4AAAAJ&view_op=list_works&sortby=pubdate" },
-    { label: "GitHub", url: "" },
+    { label: "GitHub", url: "https://github.com/hebrotem" },
     { label: "LinkedIn", url: "https://www.linkedin.com/in/tamosa/" },
     { label: "Twitter", url: "https://x.com/real_tope" }
   ],
 
-  subtitle: "Ph.D. Candidate, Industrial Engineering, Purdue University",
+  subtitle: "Ph.D. Student, Industrial Engineering, Purdue University",
 
   /* Bio paragraphs. These are yours, so simple HTML links are allowed: <a href="...">text</a> */
   bio: [
-    'I\'m a Ph.D. candidate at <a href="https://www.purdue.edu">Purdue University</a> in the MARS Lab, advised by Professor Yu She and co-advised by Professor <a href="https://quan-luu.github.io/">Quan Luu</a> (University of Nebraska–Lincoln).',
+    'I\'m a Ph.D. student at <a href="https://www.purdue.edu">Purdue University</a> in the MARS Lab, advised by Professor Yu She and co-advised by Professor <a href="https://quan-luu.github.io/">Quan Luu</a> (University of Nebraska–Lincoln).',
     'I received my M.Sc. in Electrical and Electronic Engineering from <a href="https://www.utp.edu.my">Universiti Teknologi PETRONAS</a>, and my B.Eng. in Computer Engineering.',
     'I am looking for Research Scientist and Robot Learning roles in industry after my Ph.D.'
   ],
