@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temitope Amosa</title>
+<meta name="claude:search" content="An academic homepage for a robotics PhD candidate in the classic single-column researcher style: name, bio and photo at the top, then news, publications with teaser images and bracketed links, supervised students, awards and service. White page, Lato type, blue links, a small animated tactile-sensor marker grid.">
+<meta name="description" content="Robotics PhD candidate at Purdue working on visuotactile robot manipulation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, classic researcher homepage (Jon Barron template lineage)
+   IDEA: one narrow column you read top to bottom, like a CV page
+   PICTURE: profile photo beside the bio; teaser image beside each paper; one slim animated gel-marker strip
+   COLOUR and TYPE: white, near-black text, link blue #1772d0 with orange hover, pale yellow highlight for selected papers; Lato
+   LAYOUT: nav → name/subtitle/bio/link buttons + photo → research → news → publications → students → awards → service → footer */
+:root{color-scheme:light;--ink:#1f1f1f;--soft:#666;--line:#e6e6e6;--link:#1772d0;--hover:#f09228;--hl:#ffffd0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.6 Lato,Verdana,Helvetica,sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}a:hover,a:focus{color:var(--hover)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--hover);outline-offset:2px}
+.col{max-width:1040px;margin:0 auto;padding:0 18px}
+h2{font-size:28px;font-weight:700;margin:36px 0 14px;line-height:1.2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line)}
+nav.top .col{display:flex;gap:2px 18px;flex-wrap:wrap;justify-content:flex-end;padding-block:10px}
+nav.top a{font-size:15px;padding:2px 0}
+</style>
+<nav class="top" aria-label="Sections"><div class="col">
+  <a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#students">Students</a><a href="#awards">Awards</a><a href="#service">Service</a>
+</div></nav>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:40px;align-items:start;padding-top:28px}
+.intro h1{font-size:clamp(34px,5vw,44px);font-weight:700;line-height:1.1;margin:0;letter-spacing:-.01em}
+.namewrap{display:inline-block;max-width:100%;margin-bottom:10px}
+.gelline{display:block;width:100%;height:26px;margin-top:4px;padding:0;border:0;border-radius:4px;background:#f4efe1;position:relative;overflow:hidden;cursor:pointer}
+.gelline svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sub{font-size:19px;color:#5f6670;margin:0 0 16px}
+.bio p{margin:0 0 12px;font-size:17.5px;line-height:1.7}
+.contact{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
+.contact a,.contact .soon{font-size:18px;line-height:1.35}
+.contact .soon{color:#b4b4b4}
+.photo{width:250px;height:250px;border-radius:50%;overflow:hidden;background:#f2efe6;display:grid;place-items:center;font-size:64px;color:#8a7a50;margin-top:20px}
+.photo img{width:100%;height:100%;object-fit:cover}
+hr.div{border:0;border-top:1px solid var(--line);margin:30px 0 0}
+.research p{font-size:17.5px;line-height:1.7;margin:0 0 12px}
+.research ol{margin:0;padding-left:28px}
+.research li{font-size:17.5px;line-height:1.7;margin:0 0 10px;padding-left:4px}
+@media(max-width:700px){.intro{grid-template-columns:1fr;gap:10px}.photo{width:170px;height:170px;font-size:44px;margin:0;grid-row:1}}
+</style>
+<header class="col" id="home">
+  <div class="intro">
+    <div>
+      <div class="namewrap">
+        <h1 id="name">Temitope Amosa</h1>
+        <button type="button" class="gelline" id="gelBtn" aria-pressed="false" aria-label="Tactile sensor animations. Click to pause or play them." title="Click to pause or play the animations">
+          <svg id="gel" aria-hidden="true"></svg>
+        </button>
+      </div>
+      <p class="sub" id="sub"></p>
+      <div class="bio" id="bio"></div>
+      <p class="contact" id="links"></p>
+    </div>
+    <div class="photo" id="photo" aria-hidden="true"></div>
+  </div>
+  <hr class="div">
+</header>
+
+<section class="col research" id="research">
+  <h2>Research</h2>
+  <p id="resIntro"></p>
+  <ol id="resList"></ol>
+</section>
+
+<style>
+.news ul{margin:0;padding:4px 12px 4px 30px;max-height:200px;overflow-y:auto;border:1px solid var(--line);border-radius:6px;scrollbar-width:thin;overscroll-behavior:contain}
+.news li{margin:4px 0}
+.news .d{font-weight:700}
+.new{color:#e0201b;font-weight:700;font-size:13px;margin-left:4px}
+</style>
+<section class="col news" id="news">
+  <h2>News</h2>
+  <ul id="newsList" tabindex="0" aria-label="News, scrollable"></ul>
+</section>
+
+<style>
+.lead{margin:0 0 8px;color:var(--ink)}
+.row{display:grid;grid-template-columns:42% minmax(0,1fr);gap:28px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.row:first-child{border-top:0}
+.teaser{border-radius:10px;overflow:hidden;background:#f4efe1;box-shadow:0 1px 3px #0000001a}
+.teaser img,.teaser video{width:100%;height:auto;display:block}
+.teaser svg{width:100%;aspect-ratio:2.05/1;display:block}
+.teaser svg.gelanim{background:#f4efe1}
+.ptitle{display:block;font-weight:700;font-size:18px;line-height:1.38;color:#1b2a5e;margin-bottom:4px}
+a.ptitle:hover{color:var(--hover)}
+.row p{margin:3px 0 0;font-size:15.5px;line-height:1.55}
+.au b{font-weight:700}
+.ve{font-style:italic}
+.pres{margin:8px 0 0;padding-left:18px;font-size:14.5px;color:var(--soft);line-height:1.5}
+.pres li{margin:2px 0}.pres li::marker{color:#b9c0cc}
+.tag{display:inline-block;margin-left:6px;padding:0 8px;border-radius:10px;background:#fdf0d5;color:#8a4b00;font-weight:700;font-size:13px;line-height:20px;white-space:nowrap}
+.lk{margin-top:10px!important}.lk a,.lk button,.lk .soon{margin-right:14px;font-weight:700}
+.lk .soon{color:#b4b4b4;cursor:default}
+.lk button{background:none;border:0;padding:0;color:var(--link);font:inherit;font-weight:700;cursor:pointer}
+.lk button:hover{color:var(--hover)}
+.sm{margin-top:10px!important;color:#333}
+@media(max-width:640px){.row{grid-template-columns:1fr;gap:12px;padding:18px 0}.teaser{max-width:420px}.ptitle{font-size:17px}}
+</style>
+<main>
+<section class="col" id="publications">
+  <h2>Publications</h2>
+  <div id="pubs"></div>
+  <p id="morePubs" class="tools"></p>
+</section>
+
+
+<style>
+.stu{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px 20px}
+.st{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center}
+.st .ph{width:56px;height:56px;border-radius:50%;overflow:hidden;background:#f2efe6;color:#8a7a50;display:grid;place-items:center;font-weight:700}
+.st .ph img{width:100%;height:100%;object-fit:cover}
+.st p{margin:0;line-height:1.4}.st .pg{color:var(--soft);font-size:14px}
+</style>
+<section class="col" id="students">
+  <h2>Students</h2>
+  <p class="lead">Students I supervise in the MARS Lab. If you'd like to work with me, email me with your background and what you want to build.</p>
+  <div class="stu" id="stuNow"></div>
+  <div id="stuAlum"></div>
+</section>
+
+<style>
+.plain{margin:0;padding-left:20px}.plain li{margin:4px 0}
+</style>
+<section class="col" id="awards">
+  <h2>Awards and honors</h2>
+  <ul class="plain" id="awardList"></ul>
+</section>
+<section class="col" id="service">
+  <h2>Professional service</h2>
+  <ul class="plain" id="serviceList"></ul>
+</section>
+</main>
+
+<style>
+footer{margin-top:44px;padding:20px 0 36px;text-align:right;color:var(--soft);font-size:13px}
+dialog{border:1px solid var(--line);border-radius:8px;padding:18px;width:min(640px,92vw)}
+dialog pre{background:#f7f7f7;padding:12px;border-radius:4px;overflow-x:auto;font-size:13px;margin:0 0 12px;white-space:pre-wrap}
+dialog button{font:inherit;padding:8px 14px;border-radius:4px;border:1px solid #ccc;background:#fff;cursor:pointer;min-height:40px;margin-right:8px}
+</style>
+<footer class="col">
+  <span id="copy"></span><br>
+  Design follows <a href="https://github.com/jonbarron/jonbarron_website" target="_blank" rel="noopener">Jon Barron's template</a>.
+</footer>
+
+<dialog id="bib" aria-label="BibTeX">
+  <pre id="bibText"></pre>
+  <button type="button" id="bibCopy">Copy</button><button type="button" id="bibClose">Close</button>
+</dialog>
+
+<script src="assets/data.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
