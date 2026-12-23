@@ -59,7 +59,7 @@ window.SITE = {
     { date: "Dec 2026", isNew: true, text: "Feel2Improve, on RL refinement of visuotactile diffusion policies, is coming to arXiv soon." },
     { date: "Nov 2026", text: "LuxTac, an open-source optical tactile skin with three-axis force sensing, is out on arXiv." },
     { date: "2026", text: "Reviewing for IEEE ICRA 2027 and RSS 2027." },
-    { date: "2026", text: "Organized ICON Student Lunch sessions with Nikolaus Correll and Faraz Yousuf (Eli Lilly)." },
+    { date: "2026", text: "Organized ICON Student Lunch sessions in Fall hosting Prof. Nikolaus Correll (N.D) and Faraz Yousuf (Eli Lilly)." },
     { date: "2025", text: "Received an NSF Student Attendee Scholarship for PECI 2025." }
   ],
 
